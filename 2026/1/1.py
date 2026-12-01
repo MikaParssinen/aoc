@@ -2,7 +2,7 @@ index = 0
 truth = []
 answer = {}
 
-with open("input.txt") as file:
+with open("id.txt") as file:
     for x in file:
         x = x.strip() # Clean the lines
         truth.insert(index, x)
