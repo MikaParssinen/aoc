@@ -1,2 +1,1 @@
-# aoc
-Advent of Code solutions
+My solutions to Advent of Code, a yearly December event of programming puzzles wrapped in a Christmas story.
